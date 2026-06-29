@@ -132,7 +132,7 @@ Textures: **CC BY-SA 4.0** — credit appreciated.
 
 ## 🙏 Credits
 
-- Concept & code: theo  
+- Concept & code: ronrob-lu  
 - Textures: AI-generated (pixel-art style, game-ready)  
 - Physics model inspired by real trampoline mechanics and Minetest entity physics
 
